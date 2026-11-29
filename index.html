@@ -85,6 +85,38 @@
 
     a:hover { background: #2337ae; }
     a:focus-visible { outline: 3px solid #172034; outline-offset: 4px; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      h1, main p {
+        animation: rise-in 480ms ease-out backwards;
+      }
+
+      main p { animation-delay: 100ms; }
+
+      h1 span {
+        display: inline-block;
+        animation: dot-drop 580ms 150ms backwards;
+      }
+
+      main a { transition: translate 160ms ease-out, background-color 160ms; }
+      main a:focus-visible { translate: 0 -2px; }
+
+      @media (hover: hover) {
+        main a:hover { translate: 0 -2px; }
+      }
+    }
+
+    @keyframes rise-in {
+      from { opacity: 0; transform: translateY(.65rem); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes dot-drop {
+      0% { opacity: 0; transform: translateY(-.4em); }
+      55% { opacity: 1; transform: translateY(0); }
+      75% { transform: translateY(-.09em); }
+      100% { transform: translateY(0); }
+    }
   </style>
 </head>
 <body>
