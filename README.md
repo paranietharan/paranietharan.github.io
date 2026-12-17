@@ -1,3 +1,9 @@
 # paranietharan.github.io
 
-Personal profile hub built with HTML, CSS, and JavaScript.
+Personal page built with HTML and CSS.
+
+## Local preview
+
+```bash
+python3 -m http.server 8000
+```
