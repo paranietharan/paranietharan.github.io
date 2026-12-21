@@ -1,6 +1,6 @@
 # paranietharan.github.io
 
-Personal page built with HTML and CSS.
+Static terminal-style profile page built with pure HTML and CSS.
 
 ## Local preview
 
