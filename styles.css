@@ -3,13 +3,14 @@
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
     Consolas, "Liberation Mono", "Courier New", monospace;
   --bg: #0d1117;
+  --surface: #161b22;
+  --border: #30363d;
   --text: #e6edf3;
   --text-muted: #8b949e;
   --prompt-user: #70c4fa;
   --prompt-host: #8e94ff;
   --prompt-punct: #6e7681;
   --link: #8cc8ff;
-  --link-underline: rgba(140, 200, 255, 0.45);
   --link-hover: #bae6fd;
 }
 
@@ -45,16 +46,12 @@ body {
   max-width: 44rem;
 }
 
-/* Prompts */
+/* Prompt */
 .prompt {
   margin: 0;
   font-size: 1rem;
   font-weight: 500;
   white-space: nowrap;
-}
-
-.prompt-bottom {
-  margin-top: 1.85rem;
 }
 
 .p-user {
@@ -75,48 +72,91 @@ body {
   margin-left: 0.3rem;
 }
 
-/* Contact list */
-.contact-list {
-  display: grid;
-  grid-template-columns: 6.5rem minmax(0, 1fr);
+/* Redirect notice */
+.redirect-msg {
   margin: 1.25rem 0 0;
-  row-gap: 0.45rem;
-  column-gap: 1rem;
-  align-items: baseline;
+  color: var(--text-muted);
   font-size: 0.96rem;
 }
 
-.contact-list dt {
-  color: var(--text-muted);
+.redirect-msg strong {
+  color: var(--text);
+  font-weight: 600;
 }
 
-.contact-list dd {
-  margin: 0;
-  min-width: 0;
-  overflow-wrap: anywhere;
+.countdown {
+  display: inline-block;
+  min-width: 0.7em;
+  text-align: center;
+  color: var(--prompt-user);
+  font-weight: 600;
 }
 
-.contact-list a {
+/* Primary button */
+.actions {
+  margin-top: 1.4rem;
+}
+
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.15rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
   color: var(--link);
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  font-weight: 500;
   text-decoration: none;
-  border-bottom: 1px dashed var(--link-underline);
+  transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
+}
+
+.cta-btn:hover {
+  color: var(--link-hover);
+  border-color: var(--prompt-user);
+  background-color: #1c232d;
+}
+
+.cta-btn:focus-visible {
+  color: var(--link-hover);
+  border-color: var(--prompt-user);
+  outline: 2px solid var(--link-hover);
+  outline-offset: 3px;
+}
+
+/* Secondary links */
+.secondary-links {
+  margin: 1.5rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.secondary-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(139, 148, 158, 0.45);
   padding-bottom: 1px;
   transition: color 150ms ease, border-color 150ms ease;
 }
 
-.contact-list a:hover {
+.secondary-links a:hover,
+.secondary-links a:focus-visible {
   color: var(--link-hover);
   border-bottom-color: var(--link-hover);
   border-bottom-style: solid;
 }
 
-.contact-list a:focus-visible {
-  color: var(--link-hover);
-  border-bottom-color: var(--link-hover);
-  border-bottom-style: solid;
+.secondary-links a:focus-visible {
   outline: 2px solid var(--link-hover);
-  outline-offset: 4px;
+  outline-offset: 3px;
   border-radius: 2px;
+}
+
+.secondary-links .sep {
+  margin: 0 0.55rem;
+  color: var(--prompt-punct);
 }
 
 .sr-only {
@@ -132,7 +172,8 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .contact-list a {
+  .cta-btn,
+  .secondary-links a {
     transition: none;
   }
 }
@@ -147,12 +188,16 @@ body {
   .prompt {
     font-size: 0.86rem;
     white-space: normal;
+    overflow-wrap: anywhere;
   }
 
-  .contact-list {
-    margin-top: 1rem;
-    grid-template-columns: 5.5rem minmax(0, 1fr);
-    column-gap: 0.65rem;
+  .redirect-msg {
+    font-size: 0.88rem;
+  }
+
+  .cta-btn {
+    width: 100%;
+    justify-content: center;
     font-size: 0.88rem;
   }
 }

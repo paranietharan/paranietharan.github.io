@@ -4,60 +4,75 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Paranietharan Palasuntharam — Software Engineer</title>
-  <meta name="description" content="Connect with Paranietharan Palasuntharam — Software Engineer. Email, portfolio, LinkedIn, and GitHub." />
+  <meta http-equiv="refresh" content="5; url=https://paranietharan.com" />
+  <title>Paranietharan Palasuntharam — Redirecting…</title>
+  <meta name="description" content="Redirecting to Paranietharan Palasuntharam's portfolio at paranietharan.com." />
   <meta name="theme-color" content="#0d1117" />
-  <link rel="canonical" href="https://paranietharan.github.io/" />
+  <link rel="canonical" href="https://paranietharan.com/" />
   <link rel="icon" type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d1117'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='ui-monospace,monospace' font-size='14' font-weight='700' fill='%2370c4fa'%3E%3E_%3C/text%3E%3C/svg%3E" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="profile" />
-  <meta property="og:url" content="https://paranietharan.github.io/" />
+  <meta property="og:url" content="https://paranietharan.com/" />
   <meta property="og:title" content="Paranietharan Palasuntharam — Software Engineer" />
-  <meta property="og:description" content="Connect with Paranietharan Palasuntharam — Software Engineer. Email, portfolio, LinkedIn, and GitHub." />
+  <meta property="og:description" content="Portfolio and projects at paranietharan.com." />
   <meta property="og:site_name" content="Paranietharan" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Paranietharan Palasuntharam — Software Engineer" />
-  <meta name="twitter:description" content="Connect with Paranietharan Palasuntharam — Software Engineer. Email, portfolio, LinkedIn, and GitHub." />
+  <meta name="twitter:description" content="Portfolio and projects at paranietharan.com." />
 
   <!-- Google Fonts: IBM Plex Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="./styles.css?v=4" />
+  <link rel="stylesheet" href="./styles.css?v=5" />
 </head>
 
 <body>
-  <main class="terminal-page" aria-label="Profile overview">
+  <main class="terminal-page" aria-label="Redirect notice">
     <h1 class="sr-only">Paranietharan Palasuntharam</h1>
 
     <p class="prompt">
       <span class="p-user">paranietharan</span><span class="p-muted">@</span><span class="p-host">github.io</span><span class="p-muted">:~$</span>
-      <span class="p-cmd">whoami</span>
+      <span class="p-cmd">open https://paranietharan.com</span>
     </p>
 
-    <dl class="contact-list">
-      <dt>email</dt>
-      <dd><a href="mailto:paranietharan20@gmail.com">paranietharan20@gmail.com</a></dd>
+    <p class="redirect-msg" aria-live="polite">
+      Redirecting to <strong>paranietharan.com</strong> in <span id="countdown" class="countdown">5</span>s…
+    </p>
 
-      <dt>web</dt>
-      <dd><a href="https://paranietharan.com" target="_blank" rel="noopener noreferrer">paranietharan.com<span class="sr-only"> (opens in a new tab)</span></a></dd>
+    <div class="actions">
+      <a class="cta-btn" href="https://paranietharan.com">Go to paranietharan.com <span aria-hidden="true">→</span></a>
+    </div>
 
-      <dt>linkedin</dt>
-      <dd><a href="https://www.linkedin.com/in/paranietharan-palasuntharam" target="_blank" rel="noopener noreferrer">linkedin.com/in/paranietharan-palasuntharam<span class="sr-only"> (opens in a new tab)</span></a></dd>
-
-      <dt>github</dt>
-      <dd><a href="https://github.com/paranietharan" target="_blank" rel="noopener noreferrer">github.com/paranietharan<span class="sr-only"> (opens in a new tab)</span></a></dd>
-    </dl>
-
-    <p class="prompt prompt-bottom" aria-hidden="true">
-      <span class="p-user">paranietharan</span><span class="p-muted">@</span><span class="p-host">github.io</span><span class="p-muted">:~$</span>
+    <p class="secondary-links">
+      <a href="https://www.linkedin.com/in/paranietharan-palasuntharam" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
+      <span class="sep" aria-hidden="true">·</span>
+      <a href="https://github.com/paranietharan" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
     </p>
   </main>
+
+  <script>
+    (function () {
+      var target = "https://paranietharan.com";
+      var seconds = 5;
+      var el = document.getElementById("countdown");
+      var timer = setInterval(function () {
+        seconds -= 1;
+        if (el && seconds >= 0) {
+          el.textContent = String(seconds);
+        }
+        if (seconds <= 0) {
+          clearInterval(timer);
+          window.location.replace(target);
+        }
+      }, 1000);
+    })();
+  </script>
 </body>
 
 </html>

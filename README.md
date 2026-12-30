@@ -1,9 +1,3 @@
 # paranietharan.github.io
 
-Static terminal-style profile page built with pure HTML and CSS.
-
-## Local preview
-
-```bash
-python3 -m http.server 8000
-```
+Minimal terminal-style landing page that automatically redirects to [paranietharan.com](https://paranietharan.com) after 5 seconds, with a manual button and links to LinkedIn and GitHub.
