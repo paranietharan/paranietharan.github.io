@@ -4,60 +4,239 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Paranietharan Palasuntharam — Software Engineer</title>
-  <meta name="description" content="Connect with Paranietharan Palasuntharam — Software Engineer. Email, portfolio, LinkedIn, and GitHub." />
-  <meta name="theme-color" content="#0d1117" />
-  <link rel="canonical" href="https://paranietharan.github.io/" />
+  <title>Redirecting to paranietharan.com</title>
+  <meta name="description" content="Forwarding request from paranietharan.github.io to paranietharan.com." />
+  <meta name="theme-color" content="#09090b" />
+  <link rel="canonical" href="https://paranietharan.com/" />
+  <noscript><meta http-equiv="refresh" content="0; url=https://paranietharan.com" /></noscript>
   <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d1117'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='ui-monospace,monospace' font-size='14' font-weight='700' fill='%2370c4fa'%3E%3E_%3C/text%3E%3C/svg%3E" />
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2309090b'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='ui-monospace,monospace' font-size='14' font-weight='700' fill='%2338bdf8'%3E%3E_%3C/text%3E%3C/svg%3E" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="profile" />
-  <meta property="og:url" content="https://paranietharan.github.io/" />
+  <meta property="og:url" content="https://paranietharan.com/" />
   <meta property="og:title" content="Paranietharan Palasuntharam — Software Engineer" />
-  <meta property="og:description" content="Connect with Paranietharan Palasuntharam — Software Engineer. Email, portfolio, LinkedIn, and GitHub." />
+  <meta property="og:description" content="Portfolio and projects at paranietharan.com." />
   <meta property="og:site_name" content="Paranietharan" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Paranietharan Palasuntharam — Software Engineer" />
-  <meta name="twitter:description" content="Connect with Paranietharan Palasuntharam — Software Engineer. Email, portfolio, LinkedIn, and GitHub." />
+  <meta name="twitter:description" content="Portfolio and projects at paranietharan.com." />
 
-  <!-- Google Fonts: IBM Plex Mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="./styles.css?v=4" />
+  <link rel="stylesheet" href="./styles.css?v=6" />
 </head>
 
 <body>
-  <main class="terminal-page" aria-label="Profile overview">
-    <h1 class="sr-only">Paranietharan Palasuntharam</h1>
+  <main class="root" aria-label="Forwarding to paranietharan.com">
+    <canvas class="bg-canvas" id="bgCanvas" aria-hidden="true"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
 
-    <p class="prompt">
-      <span class="p-user">paranietharan</span><span class="p-muted">@</span><span class="p-host">github.io</span><span class="p-muted">:~$</span>
-      <span class="p-cmd">whoami</span>
-    </p>
+    <section class="card" id="card">
+      <div class="card-header">
+        <span>DNS / EDGE REDIRECT</span>
+        <span class="badge"><span class="badge-dot" aria-hidden="true"></span>HTTP 301 PERMANENT</span>
+      </div>
 
-    <dl class="contact-list">
-      <dt>email</dt>
-      <dd><a href="mailto:paranietharan20@gmail.com">paranietharan20@gmail.com</a></dd>
+      <div class="pipeline">
+        <div class="stage" id="stage1">
+          <div class="stage-top">
+            <span class="step-num">01 / INGRESS</span>
+            <span class="pill" id="pill1">PENDING</span>
+          </div>
+          <div class="stage-title">GITHUB.IO</div>
+          <div class="stage-sub">paranietharan.github.io</div>
+        </div>
 
-      <dt>web</dt>
-      <dd><a href="https://paranietharan.com" target="_blank" rel="noopener noreferrer">paranietharan.com<span class="sr-only"> (opens in a new tab)</span></a></dd>
+        <svg class="connector" viewBox="0 0 72 24" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="0" y1="12" x2="72" y2="12" stroke="rgba(255,255,255,0.14)" stroke-width="1.5" stroke-dasharray="3 4" />
+          <line id="trail1" x1="0" y1="12" x2="0" y2="12" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" />
+          <circle id="packet1" cx="0" cy="12" r="3" fill="#ffffff" opacity="0" />
+        </svg>
 
-      <dt>linkedin</dt>
-      <dd><a href="https://www.linkedin.com/in/paranietharan-palasuntharam" target="_blank" rel="noopener noreferrer">linkedin.com/in/paranietharan-palasuntharam<span class="sr-only"> (opens in a new tab)</span></a></dd>
+        <div class="stage" id="stage2">
+          <div class="stage-top">
+            <span class="step-num">02 / EDGE</span>
+            <span class="pill" id="pill2">WAITING</span>
+          </div>
+          <div class="stage-title">RESOLVE 301</div>
+          <div class="stage-sub">Canonical redirect rule</div>
+        </div>
 
-      <dt>github</dt>
-      <dd><a href="https://github.com/paranietharan" target="_blank" rel="noopener noreferrer">github.com/paranietharan<span class="sr-only"> (opens in a new tab)</span></a></dd>
-    </dl>
+        <svg class="connector" viewBox="0 0 72 24" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="0" y1="12" x2="72" y2="12" stroke="rgba(255,255,255,0.14)" stroke-width="1.5" stroke-dasharray="3 4" />
+          <line id="trail2" x1="0" y1="12" x2="0" y2="12" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" />
+          <circle id="packet2" cx="0" cy="12" r="3" fill="#ffffff" opacity="0" />
+        </svg>
 
-    <p class="prompt prompt-bottom" aria-hidden="true">
-      <span class="p-user">paranietharan</span><span class="p-muted">@</span><span class="p-host">github.io</span><span class="p-muted">:~$</span>
-    </p>
+        <div class="stage target" id="stage3">
+          <div class="stage-top">
+            <span class="step-num">03 / TARGET</span>
+            <span class="pill" id="pill3">STANDBY</span>
+          </div>
+          <div class="stage-title">PARANIETHARAN.COM</div>
+          <div class="stage-sub">Primary developer portfolio</div>
+        </div>
+      </div>
+
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <div class="card-footer">
+        <span class="status-text" id="statusText" aria-live="polite">Initializing route trace…</span>
+        <a class="cta-link" href="https://paranietharan.com">Open paranietharan.com <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
   </main>
+
+  <script>
+    (function () {
+      var DEST = "https://paranietharan.com";
+      var DURATION = 2800;
+
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        window.location.replace(DEST);
+        return;
+      }
+
+      var canvas = document.getElementById("bgCanvas");
+      var ctx = canvas.getContext("2d");
+      var card = document.getElementById("card");
+      var stage1 = document.getElementById("stage1");
+      var stage2 = document.getElementById("stage2");
+      var stage3 = document.getElementById("stage3");
+      var pill1 = document.getElementById("pill1");
+      var pill2 = document.getElementById("pill2");
+      var pill3 = document.getElementById("pill3");
+      var trail1 = document.getElementById("trail1");
+      var trail2 = document.getElementById("trail2");
+      var packet1 = document.getElementById("packet1");
+      var packet2 = document.getElementById("packet2");
+      var progressBar = document.getElementById("progressBar");
+      var statusText = document.getElementById("statusText");
+
+      var width = 0;
+      var height = 0;
+      var stars = Array.from({ length: 130 }, function () {
+        return {
+          x: (Math.random() - 0.5) * 1600,
+          y: (Math.random() - 0.5) * 1000,
+          z: Math.random() * 1000 + 100,
+          pz: 1000
+        };
+      });
+
+      function resize() {
+        var dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      resize();
+      window.addEventListener("resize", resize);
+
+      function clamp01(v) {
+        return v < 0 ? 0 : v > 1 ? 1 : v;
+      }
+
+      function easeOutCubic(t) {
+        return 1 - Math.pow(1 - t, 3);
+      }
+
+      var s1Done = false;
+      var s2Done = false;
+      var s3Done = false;
+      var startTime = null;
+
+      function frame(now) {
+        if (!startTime) startTime = now;
+        var p = Math.min((now - startTime) / DURATION, 1);
+
+        // Starfield warp background
+        var speed = 2.5 + Math.pow(p, 3) * 44;
+        ctx.fillStyle = "rgba(9, 9, 11, 0.34)";
+        ctx.fillRect(0, 0, width, height);
+        var cx = width / 2;
+        var cy = height / 2;
+        for (var i = 0; i < stars.length; i++) {
+          var s = stars[i];
+          s.pz = s.z;
+          s.z -= speed;
+          if (s.z <= 1) {
+            s.x = (Math.random() - 0.5) * 1600;
+            s.y = (Math.random() - 0.5) * 1000;
+            s.z = 1000;
+            s.pz = 1000;
+          }
+          ctx.strokeStyle = "rgba(220, 235, 255, " + Math.min(1, (1 - s.z / 1000) * 0.5) + ")";
+          ctx.lineWidth = Math.max(0.8, (1 - s.z / 1000) * 1.8);
+          ctx.beginPath();
+          ctx.moveTo((s.x / s.pz) * 420 + cx, (s.y / s.pz) * 420 + cy);
+          ctx.lineTo((s.x / s.z) * 420 + cx, (s.y / s.z) * 420 + cy);
+          ctx.stroke();
+        }
+
+        // Progress bar
+        progressBar.style.width = (p * 100).toFixed(1) + "%";
+
+        // Stage 1: Ingress
+        if (!s1Done && p >= 0.08) {
+          s1Done = true;
+          stage1.classList.add("done");
+          pill1.textContent = "200 OK";
+          statusText.textContent = "Resolving canonical 301 rule…";
+        }
+
+        // Connector 1 packet (0.12 -> 0.42)
+        var c1 = easeOutCubic(clamp01((p - 0.12) / 0.30));
+        if (p >= 0.12) {
+          var x1 = (c1 * 72).toFixed(2);
+          trail1.setAttribute("x2", x1);
+          packet1.setAttribute("cx", x1);
+          packet1.setAttribute("opacity", p <= 0.45 ? "1" : "0");
+        }
+
+        // Stage 2: Edge 301
+        if (!s2Done && p >= 0.44) {
+          s2Done = true;
+          stage2.classList.add("done");
+          pill2.textContent = "301 MOVED";
+          statusText.textContent = "Routing packet to primary domain…";
+        }
+
+        // Connector 2 packet (0.48 -> 0.78)
+        var c2 = easeOutCubic(clamp01((p - 0.48) / 0.30));
+        if (p >= 0.48) {
+          var x2 = (c2 * 72).toFixed(2);
+          trail2.setAttribute("x2", x2);
+          packet2.setAttribute("cx", x2);
+          packet2.setAttribute("opacity", p <= 0.82 ? "1" : "0");
+        }
+
+        // Stage 3: Target locked + warp
+        if (!s3Done && p >= 0.82) {
+          s3Done = true;
+          stage3.classList.add("arrived");
+          pill3.textContent = "LOCKED";
+          statusText.textContent = "Handshake complete. Entering paranietharan.com…";
+          card.classList.add("warping");
+        }
+
+        if (p >= 1) {
+          window.location.replace(DEST);
+          return;
+        }
+
+        requestAnimationFrame(frame);
+      }
+
+      requestAnimationFrame(frame);
+    })();
+  </script>
 </body>
 
 </html>

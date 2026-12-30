@@ -1,9 +1,3 @@
 # paranietharan.github.io
 
-Static terminal-style profile page built with pure HTML and CSS.
-
-## Local preview
-
-```bash
-python3 -m http.server 8000
-```
+Animated DNS / Edge 301 redirect page that smoothly forwards visitors from `paranietharan.github.io` to [paranietharan.com](https://paranietharan.com) (~2.8s warp starfield + 3-stage pipeline animation, instant redirect under `prefers-reduced-motion` and `<noscript>`).
